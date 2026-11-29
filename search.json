@@ -11,7 +11,7 @@
     "href": "index.html#projetos-em-destaque",
     "title": "Mica",
     "section": "Projetos em destaque",
-    "text": "Projetos em destaque\n\n\n\n\n\n\n\n\n\n\nObservatório da Arborização Urbana de São Paulo\n\n\nem andamento\narborização urbana\nclima\nSIG\norçamento público\ndados abertos\nPython\n\n\nPainel com as árvores viárias, a cobertura vegetal por distrito, as quedas e o orçamento da arborização em São Paulo, comparados com as metas do Programa de Metas, do…\n\n\n\n\n\n\n\n\n\n\n\n\nOrçamento da Cultura em São Paulo: da proposta ao pagamento\n\n\nem andamento\norçamento público\ntransparência\npolítica cultural\ndados abertos\nPython\n\n\nConsulta pública da execução orçamentária da cultura na Prefeitura de São Paulo por código de dotação, com taxas de execução, alertas e série 2003–2026 corrigida pelo IPCA.…\n\n\n\n\n\n\n\n\n\n\n\n\nCalor nas escolas municipais de São Paulo\n\n\nsensoriamento remoto\nLandsat\nilha de calor\nanálise espacial\npolíticas públicas\nPython\n\n\nTemperatura de superfície por satélite atribuída a 3.772 escolas municipais, com índices de conforto térmico e priorização para climatização, telhados frios e arborização.\n\n\n\n\n\nNenhum item correspondente"
+    "text": "Projetos em destaque\n\n\n\n\n\n\n\n\n\n\nEconomia cultural e criativa de São Paulo: trabalho, empresas e território\n\n\nem andamento\neconomia criativa\npolítica cultural\nterritório\ndados abertos\nPython\nObservable\n\n\nEstudo com dados públicos (PNAD, RAIS, CNPJ, CEMPRE, PIB) sobre o tamanho e a distribuição do setor cultural e criativo da cidade, com painel interativo por distrito e…\n\n\n\n\n\n\n\n\n\n\n\n\nObservatório da Arborização Urbana de São Paulo\n\n\nem andamento\narborização urbana\nclima\nSIG\norçamento público\ndados abertos\nPython\n\n\nPainel com as árvores viárias, a cobertura vegetal por distrito, as quedas e o orçamento da arborização em São Paulo, comparados com as metas do Programa de Metas, do…\n\n\n\n\n\n\n\n\n\n\n\n\nOrçamento da Cultura em São Paulo: da proposta ao pagamento\n\n\nem andamento\norçamento público\ntransparência\npolítica cultural\ndados abertos\nPython\n\n\nConsulta pública da execução orçamentária da cultura na Prefeitura de São Paulo por código de dotação, com taxas de execução, alertas e série 2003–2026 corrigida pelo IPCA.…\n\n\n\n\n\nNenhum item correspondente"
   },
   {
     "objectID": "projetos/orcamento-cultura/index.html",
@@ -40,20 +40,6 @@
     "title": "Orçamento da Cultura em São Paulo: da proposta ao pagamento",
     "section": "Dados, método e licenças",
     "text": "Dados, método e licenças\nFontes: SEPLAN/PMSP (execução orçamentária, dados abertos), BCB/SGS 433 (IPCA). Correção: fator = IPCA do mês-base ÷ IPCA de dezembro de cada ano. Código sob MIT; dados tratados e textos sob CC BY 4.0. Nomes de pessoa física nas descrições oficiais são mascarados (LGPD).\nComo citar: Farina, A. F. (2026). Orçamento da Cultura em São Paulo: da proposta ao pagamento Zenodo. https://doi.org/10.5281/zenodo.24399304 · Dados: https://doi.org/10.5281/zenodo.24399591"
-  },
-  {
-    "objectID": "sobre.html",
-    "href": "sobre.html",
-    "title": "Sobre",
-    "section": "",
-    "text": "Sou Analista de Políticas Públicas e Gestão Governamental (APPGG) na Prefeitura de São Paulo desde outubro de 2026, com mais de 20 anos de atuação entre gestão pública, políticas culturais e criação artística. Na Secretaria Municipal de Cultura, dirigi a Divisão de Formação Artística e Cultural e coordenei programas como o Jovem Monitor Cultural e o Vocacional; também atuo há anos como parecerista de editais de fomento à cultura.\nSou mestre em Estudos Culturais (EACH-USP) e especialista em Data Science e Analytics (ESALQ-USP) e em Gestão Pública (INPG). Neste portfólio reúno projetos pessoais de ciência de dados aplicada à cidade, feitos só com dados abertos e código aberto. Eles não representam posição oficial da Prefeitura de São Paulo.\n\nMestre em Estudos Culturais — EACH/USP\nEspecialista em Data Science e Analytics — ESALQ/USP\nEspecialista em Gestão Pública — INPG\nInteresses: análise espacial, sensoriamento remoto, políticas públicas, dados abertos\nORCID 0009-0000-5263-4919\nCurrículo Lattes\nLinkedIn"
-  },
-  {
-    "objectID": "projetos.html",
-    "href": "projetos.html",
-    "title": "Projetos",
-    "section": "",
-    "text": "Observatório da Arborização Urbana de São Paulo\n\n\n\nem andamento\n\narborização urbana\n\nclima\n\nSIG\n\norçamento público\n\ndados abertos\n\nPython\n\n\n\nPainel com as árvores viárias, a cobertura vegetal por distrito, as quedas e o orçamento da arborização em São Paulo, comparados com as metas do Programa de Metas, do…\n\n\n\n21 de nov. de 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nOrçamento da Cultura em São Paulo: da proposta ao pagamento\n\n\n\nem andamento\n\norçamento público\n\ntransparência\n\npolítica cultural\n\ndados abertos\n\nPython\n\n\n\nConsulta pública da execução orçamentária da cultura na Prefeitura de São Paulo por código de dotação, com taxas de execução, alertas e série 2003–2026 corrigida pelo IPCA.…\n\n\n\n20 de nov. de 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nCalor nas escolas municipais de São Paulo\n\n\n\nsensoriamento remoto\n\nLandsat\n\nilha de calor\n\nanálise espacial\n\npolíticas públicas\n\nPython\n\n\n\nTemperatura de superfície por satélite atribuída a 3.772 escolas municipais, com índices de conforto térmico e priorização para climatização, telhados frios e arborização.\n\n\n\n18 de nov. de 2026\n\n\n\n\n\n\nNenhum item correspondente"
   },
   {
     "objectID": "projetos/escolas-calor/index.html",
@@ -89,6 +75,48 @@
     "title": "Calor nas escolas municipais de São Paulo",
     "section": "Ferramentas",
     "text": "Ferramentas\nPython · pandas · geopandas · rasterio · exactextract · STAC / Planetary Computer · Google Earth Engine · Google Colab · Quarto"
+  },
+  {
+    "objectID": "projetos.html",
+    "href": "projetos.html",
+    "title": "Projetos",
+    "section": "",
+    "text": "Economia cultural e criativa de São Paulo: trabalho, empresas e território\n\n\n\nem andamento\n\neconomia criativa\n\npolítica cultural\n\nterritório\n\ndados abertos\n\nPython\n\nObservable\n\n\n\nEstudo com dados públicos (PNAD, RAIS, CNPJ, CEMPRE, PIB) sobre o tamanho e a distribuição do setor cultural e criativo da cidade, com painel interativo por distrito e…\n\n\n\n29 de nov. de 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nObservatório da Arborização Urbana de São Paulo\n\n\n\nem andamento\n\narborização urbana\n\nclima\n\nSIG\n\norçamento público\n\ndados abertos\n\nPython\n\n\n\nPainel com as árvores viárias, a cobertura vegetal por distrito, as quedas e o orçamento da arborização em São Paulo, comparados com as metas do Programa de Metas, do…\n\n\n\n21 de nov. de 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nOrçamento da Cultura em São Paulo: da proposta ao pagamento\n\n\n\nem andamento\n\norçamento público\n\ntransparência\n\npolítica cultural\n\ndados abertos\n\nPython\n\n\n\nConsulta pública da execução orçamentária da cultura na Prefeitura de São Paulo por código de dotação, com taxas de execução, alertas e série 2003–2026 corrigida pelo IPCA.…\n\n\n\n20 de nov. de 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nCalor nas escolas municipais de São Paulo\n\n\n\nsensoriamento remoto\n\nLandsat\n\nilha de calor\n\nanálise espacial\n\npolíticas públicas\n\nPython\n\n\n\nTemperatura de superfície por satélite atribuída a 3.772 escolas municipais, com índices de conforto térmico e priorização para climatização, telhados frios e arborização.\n\n\n\n18 de nov. de 2026\n\n\n\n\n\n\nNenhum item correspondente"
+  },
+  {
+    "objectID": "sobre.html",
+    "href": "sobre.html",
+    "title": "Sobre",
+    "section": "",
+    "text": "Sou Analista de Políticas Públicas e Gestão Governamental (APPGG) na Prefeitura de São Paulo desde outubro de 2026, com mais de 20 anos de atuação entre gestão pública, políticas culturais e criação artística. Na Secretaria Municipal de Cultura, dirigi a Divisão de Formação Artística e Cultural e coordenei programas como o Jovem Monitor Cultural e o Vocacional; também atuo há anos como parecerista de editais de fomento à cultura.\nSou mestre em Estudos Culturais (EACH-USP) e especialista em Data Science e Analytics (ESALQ-USP) e em Gestão Pública (INPG). Neste portfólio reúno projetos pessoais de ciência de dados aplicada à cidade, feitos só com dados abertos e código aberto. Eles não representam posição oficial da Prefeitura de São Paulo.\n\nMestre em Estudos Culturais — EACH/USP\nEspecialista em Data Science e Analytics — ESALQ/USP\nEspecialista em Gestão Pública — INPG\nInteresses: análise espacial, sensoriamento remoto, políticas públicas, dados abertos\nORCID 0009-0000-5263-4919\nCurrículo Lattes\nLinkedIn"
+  },
+  {
+    "objectID": "projetos/economia-criativa/index.html",
+    "href": "projetos/economia-criativa/index.html",
+    "title": "Economia cultural e criativa de São Paulo: trabalho, empresas e território",
+    "section": "",
+    "text": "AvisoEm andamento · texto para discussão v0.9\n\n\n\nPróximas etapas: inventário de políticas culturais municipais e análise de associação com a dinâmica das empresas culturais por distrito.\nAbrir o painel Repositório no GitHub"
+  },
+  {
+    "objectID": "projetos/economia-criativa/index.html#resumo",
+    "href": "projetos/economia-criativa/index.html#resumo",
+    "title": "Economia cultural e criativa de São Paulo: trabalho, empresas e território",
+    "section": "Resumo",
+    "text": "Resumo\nQuanto pesa a economia cultural e criativa em São Paulo, quem trabalha nela e onde ela está? O estudo combina três olhares oficiais: o trabalho total (PNAD Contínua, com informais), o emprego formal (RAIS) e as empresas (CNPJ e CEMPRE). O recorte segue o Sistema de Informações e Indicadores Culturais do IBGE, em 71 classes de atividade.\nAchados iniciais:\n\nCerca de 9% a 10% dos ocupados da capital trabalham no setor ou em ocupação cultural.\nO setor amplo responde por cerca de 10% do PIB da cidade (estimativa por massa salarial, 2023). O núcleo cultural, por cerca de 1%.\nSão 122 mil estabelecimentos ativos no núcleo cultural, 41% deles MEI.\nA cultura formalizada se concentra no centro expandido: Pinheiros tem 72 estabelecimentos do núcleo por mil habitantes; Jardim Ângela, 2.\n\n\n\n\nEstabelecimentos ativos do núcleo cultural por mil habitantes, distritos de São Paulo, maio/2026."
+  },
+  {
+    "objectID": "projetos/economia-criativa/index.html#o-painel",
+    "href": "projetos/economia-criativa/index.html#o-painel",
+    "title": "Economia cultural e criativa de São Paulo: trabalho, empresas e território",
+    "section": "O painel",
+    "text": "O painel\n\nTrabalho (PNAD): séries 2016–2025 com intervalo de confiança, capital e estado.\nEmprego formal (RAIS): vínculos e massa salarial por grau e área criativa.\nEmpresas no território: mapa por distrito e subprefeitura, cinco indicadores e série de aberturas 2010–2025.\nPIB estimado: três fontes comparadas.\nDados: todos os agregados para download em CSV."
+  },
+  {
+    "objectID": "projetos/economia-criativa/index.html#dados-método-e-licenças",
+    "href": "projetos/economia-criativa/index.html#dados-método-e-licenças",
+    "title": "Economia cultural e criativa de São Paulo: trabalho, empresas e território",
+    "section": "Dados, método e licenças",
+    "text": "Dados, método e licenças\nFontes: IBGE (PNAD Contínua, Censo 2022, CEMPRE, PIB dos Municípios), MTE (RAIS), Receita Federal (CNPJ, via Base dos Dados), SMUL/PMSP (distritos e subprefeituras). Nenhum dado individual é publicado; células com 1 a 4 estabelecimentos são suprimidas. Código sob MIT; dados tratados e textos sob CC BY 4.0.\nComo citar: Farina, A. F. (2026). Economia cultural e criativa da cidade de São Paulo: painel de dados abertos. https://micadw.github.io/dsa-economia-criativa-sp/"
   },
   {
     "objectID": "projetos/arborizacao-sp/index.html",
