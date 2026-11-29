@@ -1,0 +1,46 @@
+---
+title: "Economia cultural e criativa de São Paulo: trabalho, empresas e território"
+description: "Estudo com dados públicos (PNAD, RAIS, CNPJ, CEMPRE, PIB) sobre o tamanho e a distribuição do setor cultural e criativo da cidade, com painel interativo por distrito e subprefeitura. Em andamento."
+date: 2026-11-29
+image: capa.png
+categories: [em andamento, economia criativa, política cultural, território, dados abertos, Python, Observable]
+toc: true
+---
+
+::: {.callout-warning appearance="simple" title="Em andamento · texto para discussão v0.9"}
+Próximas etapas: inventário de políticas culturais municipais e análise de associação com a dinâmica das empresas culturais por distrito.
+:::
+
+::: {.callout-note appearance="minimal"}
+Desenvolvido com dados abertos. Não representa posição oficial da Prefeitura de São Paulo.
+:::
+
+[Abrir o painel](https://micadw.github.io/dsa-economia-criativa-sp/){.btn .btn-primary}
+[Repositório no GitHub](https://github.com/micadw/dsa-economia-criativa-sp){.btn .btn-outline-primary}
+
+## Resumo
+
+Quanto pesa a economia cultural e criativa em São Paulo, quem trabalha nela e onde ela está? O estudo combina três olhares oficiais: o trabalho total (PNAD Contínua, com informais), o emprego formal (RAIS) e as empresas (CNPJ e CEMPRE). O recorte segue o Sistema de Informações e Indicadores Culturais do IBGE, em 71 classes de atividade.
+
+**Achados iniciais:**
+
+- Cerca de **9% a 10% dos ocupados** da capital trabalham no setor ou em ocupação cultural.
+- O setor amplo responde por cerca de **10% do PIB** da cidade (estimativa por massa salarial, 2023). O núcleo cultural, por cerca de **1%**.
+- São **122 mil estabelecimentos ativos** no núcleo cultural, 41% deles MEI.
+- A cultura formalizada se concentra no centro expandido: Pinheiros tem 72 estabelecimentos do núcleo por mil habitantes; Jardim Ângela, 2.
+
+![Estabelecimentos ativos do núcleo cultural por mil habitantes, distritos de São Paulo, maio/2026.](capa.png)
+
+## O painel
+
+- **Trabalho (PNAD):** séries 2016–2025 com intervalo de confiança, capital e estado.
+- **Emprego formal (RAIS):** vínculos e massa salarial por grau e área criativa.
+- **Empresas no território:** mapa por distrito e subprefeitura, cinco indicadores e série de aberturas 2010–2025.
+- **PIB estimado:** três fontes comparadas.
+- **Dados:** todos os agregados para download em CSV.
+
+## Dados, método e licenças
+
+Fontes: IBGE (PNAD Contínua, Censo 2022, CEMPRE, PIB dos Municípios), MTE (RAIS), Receita Federal (CNPJ, via Base dos Dados), SMUL/PMSP (distritos e subprefeituras). Nenhum dado individual é publicado; células com 1 a 4 estabelecimentos são suprimidas. Código sob MIT; dados tratados e textos sob CC BY 4.0.
+
+**Como citar:** Farina, A. F. (2026). *Economia cultural e criativa da cidade de São Paulo: painel de dados abertos*. <https://micadw.github.io/dsa-economia-criativa-sp/>
