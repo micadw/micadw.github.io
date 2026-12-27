@@ -1,3 +1,8 @@
 _site/
 .quarto/
 /.ipynb_checkpoints
+/_codigo/**/data/raw/
+/_codigo/**/modelo/
+__pycache__/
+
+/.quarto/

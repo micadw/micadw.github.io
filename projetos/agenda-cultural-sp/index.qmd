@@ -1,0 +1,54 @@
+---
+title: "Agenda Cultural SP: programação pública e privada em uma busca só"
+description: "Página que reúne a programação de museus, cinemas e centros culturais da cidade, com busca por humor ou ideia, mapa e filtros. Protótipo atualizado todo dia."
+date: 2026-12-27
+image: capa.png
+categories: [em andamento, política cultural, busca semântica, território, dados abertos, Python]
+toc: true
+---
+
+::: {.callout-warning appearance="simple" title="Em andamento · protótipo v0.3"}
+Confirme data, horário e preço no site de cada evento antes de sair de casa.
+:::
+
+::: {.callout-note appearance="minimal"}
+Desenvolvido com dados abertos. Não representa posição oficial da Prefeitura de São Paulo.
+:::
+
+[Abrir a agenda](../../agenda-cultural/index.html){.btn .btn-primary}
+[Código no GitHub](https://github.com/micadw/micadw.github.io/tree/main/_codigo/agenda-cultural-sp){.btn .btn-outline-primary}
+
+## Resumo
+
+A programação cultural de São Paulo está espalhada em agendas separadas por esfera de governo ou por instituição. Este projeto junta fontes municipais, estaduais e privadas em um formato único e permite procurar como se fala: "cansado, quero algo calmo", "samba em janeiro", "oficina na primeira semana de fevereiro".
+
+![Página inicial da Agenda Cultural SP.](capa.png)
+
+## O que a página faz
+
+- **Busca por humor ou ideia:** reconhece sentido, datas, preço, lugar e negação ("não quero cinema").
+- **Mapa:** eventos perto de você ou em volta de um ponto, com raio de 1 a 20 km.
+- **Lista:** filtros, ordenação e agrupamento por dia, tema, local e região.
+- **Cores:** claro, escuro ou colorido, com paletas de datas comemorativas.
+
+## Fontes
+
+Nesta versão: Instituto Moreira Salles, MASP, MIS, Centro Cultural São Paulo e Agenda Viva SP. O [inventário completo](https://github.com/micadw/micadw.github.io/blob/main/_codigo/agenda-cultural-sp/ref/fontes.csv) mostra a situação de cada fonte avaliada. Sites que não permitem coleta automática não são coletados.
+
+## Método
+
+Cada site é consultado uma vez por dia, respeitando o robots.txt e o intervalo pedido. São publicados só fatos (título, data, local, preço e link). As sinopses ajudam a calcular a busca, mas não são publicadas.
+
+A busca roda no aparelho de quem usa, com vetores de 128 dimensões para cerca de 20 mil palavras, extraídos do modelo aberto [potion-multilingual-128M](https://huggingface.co/minishlab/potion-multilingual-128M). O texto digitado não é enviado a ninguém.
+
+## Limites conhecidos
+
+- A maioria das fontes não informa preço em formato legível.
+- Quando a fonte traz só o título, a busca por sentido erra mais.
+- Eventos de vários dias podem não ocorrer em todos eles.
+
+## Licenças
+
+Código sob MIT; textos sob CC BY 4.0. Os dados dos eventos pertencem às respectivas fontes.
+
+**Como citar:** Farina, A. F. (2026). *Agenda Cultural SP*. <https://micadw.github.io/projetos/agenda-cultural-sp/>

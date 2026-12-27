@@ -1,0 +1,10 @@
+{
+  "animado": {"gatilhos": ["animad", "festa", "dancar", "agito", "balada", "energia", "euforic", "comemorar", "feliz"], "ideia": "festa dança show música alegria samba baile energia", "linguagens": ["Música", "Dança"]},
+  "calmo": {"gatilhos": ["calm", "tranquil", "relax", "descans", "cansad", "estress", "paz", "silenci", "devagar", "sossego"], "ideia": "calma contemplação exposição piano natureza silêncio delicadeza", "linguagens": ["Exposições", "Música"]},
+  "melancolico": {"gatilhos": ["trist", "melancol", "saudade", "sozinh", "nostalg", "pra baixo", "para baixo", "desanimad"], "ideia": "acolhimento poesia memória canção delicado encontro esperança", "linguagens": ["Música", "Cinema", "Literatura"]},
+  "curioso": {"gatilhos": ["curios", "aprender", "descobrir", "entender", "pensar", "refletir", "cabeca"], "ideia": "aprender curso debate história ciência descoberta reflexão", "linguagens": ["Cursos e oficinas", "Conversas", "Exposições"]},
+  "romantico": {"gatilhos": ["romant", "date", "namorad", "casal", "encontro a dois", "amor"], "ideia": "amor romance cinema música noite jantar", "linguagens": ["Cinema", "Música", "Teatro"]},
+  "criativo": {"gatilhos": ["criativ", "inspir", "mao na massa", "produzir", "criar"], "ideia": "oficina arte criação fotografia desenho experimentar", "linguagens": ["Cursos e oficinas", "Exposições"]},
+  "rir": {"gatilhos": ["rir", "risada", "engracad", "leve", "divertid", "humor", "entedia", "tedio"], "ideia": "comédia humor circo diversão engraçado", "linguagens": ["Teatro", "Cinema"]},
+  "intenso": {"gatilhos": ["intens", "impact", "forte", "provocad", "politic", "raiva", "visceral"], "ideia": "drama político corpo conflito denúncia experimental", "linguagens": ["Teatro", "Cinema"]}
+}

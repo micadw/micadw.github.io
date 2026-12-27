@@ -4,6 +4,7 @@ project:
   resources:
     - data/escolas_calor_sp_v2.xlsx
     - data/escolas_calor_sp_v2.csv
+    - agenda-cultural/**
 
 website:
   title: "Mica · Ciência de Dados"

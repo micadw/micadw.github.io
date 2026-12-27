@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: Se usar este projeto, cite-o como abaixo.
+title: Agenda Cultural SP
+authors:
+  - family-names: Farina
+    given-names: Amilcar Ferraz
+    orcid: https://orcid.org/0009-0000-5263-4919
+version: 0.3.0
+date-released: 2026-12-27
+license: MIT

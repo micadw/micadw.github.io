@@ -1,0 +1,27 @@
+fonte,site,natureza,robots_txt,forma_de_coleta,situacao,observacao
+Instituto Moreira Salles,ims.com.br,privado,permite,API aberta do calendário,coletando,Não informa unidade; campo de preço é ambíguo
+MASP,masp.org.br,privado,permite,página de exposições,coletando,Só exposições; falta agenda de cursos e palestras
+MIS,mis-sp.org.br,público estadual,permite,API aberta do calendário,coletando,Preço ausente; cursos mostram só a primeira data
+Centro Cultural São Paulo,centrocultural.sp.gov.br,público municipal,permite,API aberta (evento e sessão),coletando,Preço quase sempre vazio
+Agenda Viva SP,agendavivasp.com.br,público estadual,permite (15 s entre páginas),dados estruturados por evento,coletando,Páginas pesadas; limite de 32 por rodada
+Cinemateca Brasileira,cinemateca.org.br,público federal,permite,API aberta do calendário,coletor pronto sem eventos,Calendário vazio em 24/12/2026
+Theatro Municipal,theatromunicipal.org.br,público municipal,permite,API aberta (eventos),próxima,Datas ficam só no texto da página
+Instituto Tomie Ohtake,institutotomieohtake.org.br,privado,permite,API aberta (exposições),próxima,Datas ficam só no texto da página
+CCBB São Paulo,ccbb.com.br,público federal,permite,a definir,próxima,API sem tipo próprio de evento
+Japan House,japanhousesp.com.br,a confirmar,permite,a definir,próxima,API sem tipo próprio de evento
+Itaú Cultural,itaucultural.org.br,privado,permite,a definir,próxima,
+Pinacoteca,pinacoteca.org.br,público estadual,permite,a definir,próxima,Exclui /en e PDFs
+Sala São Paulo,salasaopaulo.art.br,público estadual,permite,a definir,próxima,
+Museu da Língua Portuguesa,museudalinguaportuguesa.org.br,público estadual,permite,a definir,próxima,
+MAM São Paulo,mam.org.br,privado,permite,a definir,próxima,API exige login; avaliar só a página pública
+Casa de Francisca,casadefrancisca.art.br,privado,sem arquivo,a definir,próxima,
+SP+Cultura,spmaiscultura.prefeitura.sp.gov.br,público municipal,proíbe robôs em geral,nenhuma,só link,Pedir dado aberto por canal público
+Sesc São Paulo,sescsp.org.br,privado,bloqueou o acesso (403),nenhuma,só link,Pedir autorização
+Sympla,sympla.com.br,privado,permite páginas e proíbe /api/,nenhuma,só link,API cobre eventos do próprio usuário
+Eventbrite,eventbrite.com.br,privado,não verificado,nenhuma,só link,Busca pública da API desativada
+Caixa Cultural,,público federal,não verificado,,a verificar,
+Centro Cultural Fiesp,,privado,não verificado,,a verificar,
+Biblioteca Mário de Andrade,,público municipal,não verificado,,a verificar,
+Casa das Rosas,,público estadual,não verificado,,a verificar,
+Museu Afro Brasil,,público estadual,não verificado,,a verificar,
+Memorial da América Latina,,público estadual,não verificado,,a verificar,

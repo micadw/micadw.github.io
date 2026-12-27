@@ -1,0 +1,58 @@
+# Atualiza a Agenda Cultural SP todo dia e republica o site.
+# Os dados novos vão direto para a gh-pages; a main não recebe um commit por dia.
+name: Atualizar agenda cultural
+on:
+  schedule:
+    - cron: "23 8 * * *"      # 5h23 em São Paulo
+  workflow_run:                # cada publicação do site volta a ter os dados do dia
+    workflows: ["Publicar site Quarto"]
+    types: [completed]
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: agenda-cultural
+  cancel-in-progress: true
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    defaults:
+      run:
+        working-directory: _codigo/agenda-cultural-sp
+    steps:
+      - uses: actions/checkout@v4
+      - uses: quarto-dev/quarto-actions/setup@v2
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt -r ../../requirements.txt
+      - uses: actions/cache@v4
+        with:
+          path: _codigo/agenda-cultural-sp/modelo
+          key: potion-multilingual-128M
+      - run: |
+          mkdir -p modelo data/raw
+          for f in model.safetensors tokenizer.json; do
+            [ -f modelo/$f ] || curl -fsSL -o modelo/$f https://huggingface.co/minishlab/potion-multilingual-128M/resolve/main/$f
+          done
+      # Se um site falhar hoje, vale a última coleta que deu certo.
+      - uses: actions/cache@v4
+        with:
+          path: _codigo/agenda-cultural-sp/data/raw
+          key: agenda-bruto-${{ github.run_id }}
+          restore-keys: agenda-bruto-
+      - id: coleta
+        run: python src/coletores.py
+        continue-on-error: true
+      - run: python src/montar.py modelo ../../agenda-cultural/dados
+      - uses: quarto-dev/quarto-actions/publish@v2
+        with:
+          target: gh-pages
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - if: steps.coleta.outcome == 'failure'
+        run: |
+          echo "::warning::Ao menos uma fonte falhou; veja o passo de coleta."
+          echo "Ao menos uma fonte falhou nesta rodada." >> "$GITHUB_STEP_SUMMARY"
