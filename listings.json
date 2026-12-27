@@ -1,7 +1,8 @@
 [
   {
-    "listing": "/index.html",
+    "listing": "/projetos.html",
     "items": [
+      "/projetos/agenda-cultural-sp/index.html",
       "/projetos/economia-criativa/index.html",
       "/projetos/arborizacao-sp/index.html",
       "/projetos/orcamento-cultura/index.html",
@@ -9,8 +10,9 @@
     ]
   },
   {
-    "listing": "/projetos.html",
+    "listing": "/index.html",
     "items": [
+      "/projetos/agenda-cultural-sp/index.html",
       "/projetos/economia-criativa/index.html",
       "/projetos/arborizacao-sp/index.html",
       "/projetos/orcamento-cultura/index.html",
