@@ -260,6 +260,31 @@ fotografadas
 parte
 negociacoes
 uso
+reinvencoes
+jogo
+fotografo
+ansel
+adams
+usava
+expressao
+cacador
+referir
+andar
+mundo
+maquina
+fotografica
+olhar
+atento
+buscando
+momento
+perfeito
+clicar
+obturador
+imortalizar
+cena
+interferir
+nela
+nova
 programa
 ccsp
 outros
@@ -268,30 +293,27 @@ pracas
 im
 possiveis
 cinema
-filhas
-retratos
-varzea
 tudo
 pode
 visto
-abc
-africa
-demonios
 querido
+retratos
+varzea
 mil
 nosso
 frames
+demonios
 maravilhosa
 arvore
 encantada
 covarde
+filhas
 margem
 rio
 bosque
 selvagem
 amadeo
 hipotetico
-mundo
 novo
 esquecida
 pre
@@ -413,7 +435,6 @@ mei
 performance
 enquadramento
 composicao
-fotografica
 curso
 presencial
 fevereiro
@@ -533,6 +554,17 @@ ilustrado
 flores
 passaros
 naza
+desocultar
+guiada
+criacao
+thyago
+nogueira
+sapucaia
+leandro
+mizael
+homero
+vagas
+limitadas
 homens
 cortejo
 dama
@@ -555,30 +587,6 @@ gigantes
 olinda
 nasce
 francisc
-formacao
-introducao
-pesquisa
-acervos
-imigracao
-encontrar
-familia
-livros
-matricula
-hospedaria
-lista
-bordo
-informa
-deixa
-fora
-ouvir
-quem
-migrou
-recursos
-existem
-acervo
-digital
-nesta
-equipe
 gostoso
 frances
 audiovisual
@@ -586,6 +594,31 @@ celular
 sentido
 procura
 insaciavel
+spcd
+apresentacoes
+sesc
+parque
+dom
+pedro
+ii
+17h
+respectivamente
+companhia
+capital
+paulista
+reune
+contemporaneas
+atomico
+sergio
+galdino
+flutuante
+beatriz
+hack
+play
+ground
+leticia
+forattini
+ingr
 tematica
 composicoes
 esteticas
@@ -595,7 +628,6 @@ memorias
 conhecer
 alcione
 sob
-nova
 perspectiva
 livro
 negras
@@ -620,7 +652,6 @@ encontro
 valorizacao
 culturas
 matriz
-reune
 saberes
 ancestrais
 manifestacoes
@@ -639,7 +670,6 @@ iniciacao
 dois
 encontros
 praticos
-jogo
 palhacos
 palhacas
 nao
@@ -662,6 +692,7 @@ baseado
 ep
 receita
 inedito
+formacao
 intimista
 voz
 rapaz
@@ -679,31 +710,6 @@ direcao
 arranjos
 thiago
 alves
-samba
-roda
-grupo
-simetria
-horario
-local
-area
-externa
-cena
-imigrantes
-bras
-portoes
-milhoes
-vindas
-paises
-regioes
-funcionava
-trabalhava
-ali
-acontecia
-chegada
-partida
-destino
-percorre
-polit
 re
 escuta
 unlock
@@ -715,6 +721,7 @@ reunindo
 americanos
 convidados
 vindos
+paises
 paulistas
 selecionados
 chamamento
@@ -727,12 +734,36 @@ boosters
 desculpe
 te
 incomodar
+modulo
+treino
+matutino
+semanal
+gabriela
+winter
+aulas
+feiras
+9h30
+12h
+mensalidade
+valores
+introducao
+noturno
+tamara
+borges
+19h30
+figura
+palhaca
+tecnicas
+alguns
+extras
+sextas
+apresentacao
+an
 stanley
 kubrick
 stop
 motion
 cianotipia
-12h
 ensina
 escrita
 criativa
@@ -744,42 +775,17 @@ visual
 conteudo
 redes
 sociais
-modulo
 shakespeare
 som
 furia
 abril
 primeiro
 fotografico
-desenhando
-plantas
-mata
-atlantica
-propoe
-flora
-meio
-observacao
-desenho
-especies
-vegetais
-observarao
-texturas
-nervuras
-folhas
-frutos
-desenvolvendo
-olhar
-atento
-diversidade
-botanica
-combina
-breve
-cami
 direitos
 autorais
-sextas
 festa
 alegria
+samba
 energia
 calma
 contemplacao
@@ -796,7 +802,7 @@ descoberta
 reflexao
 romance
 jantar
-criacao
+desenho
 experimentar
 comedia
 humor
@@ -813,6 +819,7 @@ so
 ainda
 aqui
 todos
+quem
 agora
 assim
 depois
@@ -859,7 +866,6 @@ contra
 dar
 boa
 estava
-alguns
 ficar
 mae
 of
@@ -872,6 +878,8 @@ deve
 podem
 vezes
 duas
+grupo
+meio
 tipo
 todas
 cara
@@ -880,7 +888,6 @@ mulher
 outras
 enquanto
 outra
-momento
 vamos
 voces
 ai
@@ -895,6 +902,7 @@ volta
 for
 pelos
 conta
+familia
 gente
 algumas
 fim
@@ -912,6 +920,7 @@ tanto
 tu
 dentro
 filho
+fora
 pois
 vao
 agua
@@ -931,6 +940,7 @@ frente
 mesma
 muitas
 tarde
+local
 morte
 segunda
 amigos
@@ -940,6 +950,7 @@ regiao
 sul
 temos
 teve
+area
 dela
 esses
 lei
@@ -962,6 +973,7 @@ geral
 lhe
 varios
 certo
+equipe
 feito
 seguranca
 terra
@@ -978,6 +990,7 @@ aquele
 deste
 feira
 fosse
+milhoes
 populacao
 posso
 quatro
@@ -1046,6 +1059,7 @@ pontos
 porem
 unidos
 atras
+deixa
 futebol
 mes
 pessoal
@@ -1060,6 +1074,7 @@ ultimo
 acabou
 aconteceu
 chegou
+encontrar
 fazem
 federal
 forte
@@ -1084,6 +1099,7 @@ campo
 coracao
 estavam
 junho
+lista
 nenhuma
 pena
 portugal
@@ -1096,6 +1112,7 @@ espaco
 evento
 filha
 oficial
+ouvir
 palavras
 perto
 principal
@@ -1120,6 +1137,7 @@ bastante
 jovem
 livre
 lingua
+nesta
 olhos
 portugues
 seis
@@ -1153,7 +1171,6 @@ trabalhar
 vale
 viver
 america
-capital
 cima
 justica
 membros
@@ -1164,6 +1181,7 @@ quarto
 seguir
 tendo
 teu
+ali
 cidades
 copa
 crianca
@@ -1249,7 +1267,9 @@ atual
 civil
 colocar
 errado
+existem
 incluindo
+livros
 perder
 somente
 usando
@@ -1310,6 +1330,8 @@ conseguiu
 dez
 mostra
 pequena
+pesquisa
+recursos
 republica
 ti
 ambiente
@@ -1356,7 +1378,6 @@ espera
 etc
 jornal
 mar
-pedro
 porta
 praia
 prisao
@@ -1418,7 +1439,6 @@ tinham
 altura
 armas
 acoes
-companhia
 dando
 dessas
 dormir
@@ -1459,6 +1479,7 @@ sorte
 televisao
 comissao
 diferenca
+digital
 entrada
 estilo
 globo
@@ -1541,7 +1562,6 @@ lembrar
 lembro
 leste
 matar
-parque
 proposta
 reuniao
 sonho
@@ -1602,7 +1622,6 @@ mexico
 necessario
 passando
 pedido
-perfeito
 porra
 realizado
 sede
@@ -1626,7 +1645,6 @@ publicado
 torna
 totalmente
 ana
-andar
 contato
 crescimento
 crise
@@ -1648,6 +1666,7 @@ sozinho
 tipos
 unidade
 vila
+africa
 aula
 conversar
 deputado
@@ -1723,11 +1742,13 @@ verdadeiro
 onibus
 analise
 argentina
+breve
 chance
 comentarios
 considerado
 contudo
 ca
+destino
 disponivel
 doenca
 efeito
@@ -1840,11 +1861,12 @@ ficando
 fique
 fisica
 graca
-ii
 instituicoes
 particular
+partida
 podera
 provas
+regioes
 seguro
 teste
 tecnico
@@ -1853,7 +1875,6 @@ voto
 otimo
 adoro
 apresentar
-aulas
 auto
 bahia
 brasilia
@@ -1867,6 +1888,7 @@ fazia
 frio
 ideias
 ligacao
+mata
 menino
 michael
 motivos
@@ -1882,7 +1904,6 @@ salvador
 serra
 solo
 tradicional
-valores
 ama
 assistir
 at
@@ -1891,6 +1912,7 @@ cargo
 carros
 explicar
 feitas
+horario
 internacionais
 lima
 medidas
@@ -2022,7 +2044,6 @@ cruz
 cancer
 dei
 elementos
-expressao
 fortes
 genero
 haver
@@ -2100,7 +2121,6 @@ visitar
 aberta
 aceitar
 animal
-apresentacao
 autoridade
 carne
 clara
@@ -2117,7 +2137,6 @@ leite
 levando
 ocorreu
 olhando
-paulista
 pedindo
 pensamento
 personagens
@@ -2182,7 +2201,6 @@ irao
 linguagem
 matematica
 meios
-maquina
 namorado
 ouvi
 palco
@@ -2225,6 +2243,7 @@ cadeia
 calor
 capa
 cenas
+chegada
 crimes
 curta
 discurso
@@ -2293,14 +2312,12 @@ conferencia
 confira
 deram
 discutir
-dom
 en
 erros
 esforco
 europeia
 excelente
 falam
-figura
 folha
 habitantes
 infancia
@@ -2308,7 +2325,6 @@ israel
 it
 mau
 naquela
-nela
 oferece
 peter
 precisar
@@ -2636,7 +2652,6 @@ significado
 sobretudo
 terreno
 terao
-tecnicas
 unido
 utilizada
 orgaos
@@ -2727,6 +2742,7 @@ paciente
 paula
 pegou
 piloto
+plantas
 populares
 pouca
 queira
@@ -2972,7 +2988,6 @@ shopping
 shows
 sofrer
 sofreu
-sergio
 tomada
 transito
 vendas
@@ -3018,7 +3033,6 @@ prefiro
 privado
 recem
 seguiu
-treino
 agenda
 am
 aplicacao
@@ -3123,7 +3137,6 @@ vizinhos
 indice
 abordagem
 alianca
-an
 atacar
 bairros
 cadeira
@@ -3240,6 +3253,7 @@ deixaram
 deixei
 encontrada
 entidade
+especies
 estranha
 ficava
 fa
@@ -3396,7 +3410,6 @@ sorriso
 soube
 superficie
 temer
-vagas
 vasco
 victor
 acordar
@@ -3598,6 +3611,7 @@ encontrados
 entendeu
 equilibrio
 excecao
+externa
 federais
 forem
 free
@@ -3654,6 +3668,7 @@ concordo
 decide
 destruir
 diretora
+diversidade
 dialogo
 eliminar
 elite
@@ -3720,6 +3735,7 @@ amplamente
 apaixonado
 ativa
 barcelona
+bordo
 brilhante
 basica
 carteira
@@ -3737,6 +3753,7 @@ elevado
 ensaio
 escritos
 fizer
+folhas
 gostosa
 graduacao
 graus
@@ -3879,6 +3896,7 @@ iremos
 mike
 moro
 naturalmente
+observacao
 perigoso
 permitindo
 postou
@@ -3887,6 +3905,7 @@ profissao
 poe
 relacionado
 relogio
+roda
 segredos
 star
 sudeste
@@ -4070,6 +4089,7 @@ estatuto
 explorar
 fantastico
 igrejas
+imigrantes
 imposto
 intelectual
 interessados
@@ -4104,7 +4124,6 @@ abrigo
 aconteca
 administrativa
 amei
-apresentacoes
 armadas
 arrumar
 ativo
@@ -4152,7 +4171,6 @@ not
 parto
 pecado
 perfeitamente
-play
 podiam
 power
 preocupa
@@ -4245,6 +4263,7 @@ sentiu
 substituir
 tocou
 torcedores
+trabalhava
 treinar
 vais
 vimos
@@ -4627,6 +4646,7 @@ tragedia
 valer
 vende
 vias
+vindas
 voltas
 acido
 acidentes
@@ -4741,6 +4761,7 @@ estacionamento
 ganhei
 good
 heranca
+informa
 iniciais
 interessantes
 mala
@@ -4766,7 +4787,6 @@ raro
 reacoes
 relevante
 resenha
-respectivamente
 roger
 rui
 sabor
@@ -5134,7 +5154,6 @@ almas
 amam
 anunciar
 armada
-borges
 cadeiras
 campeoes
 captura
@@ -5206,7 +5225,6 @@ testar
 tirei
 transparencia
 united
-usava
 usei
 viola
 vizinha
@@ -5223,7 +5241,6 @@ atualizado
 batendo
 batman
 bonitas
-buscando
 basicas
 centrais
 colocada
@@ -5286,6 +5303,7 @@ preocupacoes
 preparada
 procedimentos
 promotor
+propoe
 queima
 quiserem
 racismo
@@ -5305,6 +5323,7 @@ sucedido
 testemunha
 tipico
 viria
+abc
 acabado
 acessivel
 acordos
@@ -5353,6 +5372,7 @@ grana
 holanda
 ida
 if
+imigracao
 imperador
 importar
 inacreditavel
@@ -5530,6 +5550,7 @@ celso
 chamas
 cinza
 colocacao
+combina
 comeu
 compreende
 constitui
@@ -5560,7 +5581,6 @@ expressoes
 falsos
 favorita
 fechou
-fotografo
 fraca
 funcionam
 futura
@@ -5590,7 +5610,6 @@ queridos
 quimicos
 rebeldes
 recomendo
-referir
 relevantes
 rumores
 sabiam
@@ -5626,7 +5645,6 @@ assassinatos
 atuando
 barreira
 batata
-beatriz
 bronze
 bruce
 calca
@@ -5671,7 +5689,6 @@ impressoes
 inutil
 jay
 lacos
-leandro
 levante
 ligue
 limitada
@@ -6286,6 +6303,7 @@ famosas
 favoravel
 fm
 franquia
+frutos
 futuras
 galo
 genetica
@@ -6518,7 +6536,6 @@ exilio
 focar
 forcar
 fruta
-gabriela
 graficos
 habitacao
 hall
@@ -6724,6 +6741,7 @@ cupula
 damos
 dance
 descobriram
+desenvolvendo
 devolver
 discriminacao
 discursos
@@ -6791,7 +6809,6 @@ road
 robin
 romero
 sandra
-semanal
 service
 sinopse
 sociologia
@@ -7286,9 +7303,11 @@ tubo
 topicos
 ultra
 utilizador
+vegetais
 vilao
 viuva
 vicio
+acervo
 adaptar
 alexander
 almirante
@@ -7444,10 +7463,8 @@ estimado
 estimativa
 exigem
 externos
-extras
 falantes
 fazendas
-feiras
 feminismo
 filmar
 fixo
@@ -7595,7 +7612,6 @@ monitor
 mascaras
 nativa
 ninho
-nogueira
 noroeste
 notou
 paineis
@@ -7801,6 +7817,7 @@ exibir
 existiu
 expedicao
 fino
+flora
 food
 forno
 freire
@@ -7979,7 +7996,6 @@ muros
 nacionalidade
 nancy
 nicholas
-noturno
 other
 our
 ouviram
@@ -8442,7 +8458,6 @@ bruna
 bruxa
 caminhando
 cancelamento
-cacador
 cerrado
 chego
 colocadas
@@ -9122,6 +9137,7 @@ apontando
 assassinada
 assinaturas
 assine
+atlantica
 bancario
 bissau
 cancro
@@ -9253,6 +9269,7 @@ vacuo
 intimo
 acabaria
 aceitando
+acontecia
 ademais
 amazon
 ameacou
@@ -9651,7 +9668,6 @@ iminente
 imperial
 imprimir
 informal
-interferir
 interpretado
 investiga
 istambul
@@ -9838,6 +9854,7 @@ objetiva
 obstaculo
 paisagens
 permanentes
+portoes
 potencialmente
 pressoes
 prestigio
@@ -10456,6 +10473,7 @@ manuais
 marcacao
 marcela
 marque
+matricula
 mentiroso
 meteu
 mexicanos
@@ -10532,7 +10550,6 @@ acidentalmente
 acostumar
 acusada
 acustica
-adams
 afetado
 afins
 alfabeto
@@ -10741,7 +10758,6 @@ celebridade
 centenario
 chique
 class
-clicar
 cofres
 coleccao
 colin
@@ -12227,6 +12243,7 @@ atribui
 atualizadas
 beco
 borboletas
+bras
 burra
 bye
 cadaveres
@@ -12293,6 +12310,7 @@ financeiramente
 finge
 fode
 frentes
+funcionava
 funcione
 fundadora
 gajos
@@ -12320,7 +12338,6 @@ latin
 leme
 leslie
 liberados
-limitadas
 literarios
 madalena
 madonna
@@ -12749,7 +12766,6 @@ lancadas
 largada
 lendario
 lencol
-leticia
 liz
 lucky
 lunar
@@ -12856,7 +12872,6 @@ coloridos
 comandada
 confunde
 conquistaram
-contemporaneas
 content
 corria
 costumavam
@@ -13002,7 +13017,6 @@ travesseiro
 unem
 urbanismo
 urgentes
-winter
 without
 worth
 youth
@@ -14713,7 +14727,6 @@ rumos
 sabores
 saloes
 sediar
-sesc
 sg
 studies
 sueca
@@ -16282,6 +16295,7 @@ passatempo
 paus
 pcdob
 pelicula
+percorre
 persona
 pig
 poupanca
@@ -16962,7 +16976,6 @@ fossa
 frescos
 gogh
 gregorio
-ground
 guardam
 guido
 hart
@@ -17450,7 +17463,6 @@ feiticeira
 file
 finalizada
 finos
-flutuante
 freeman
 freios
 galhos
@@ -18987,6 +18999,7 @@ demonstrada
 dep
 deprimido
 derivadas
+desenhando
 desmond
 desportivos
 desvalorizacao
