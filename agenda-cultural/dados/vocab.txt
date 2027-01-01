@@ -262,11 +262,6 @@ negociacoes
 uso
 programa
 ccsp
-outros
-bijari
-pracas
-im
-possiveis
 cinema
 maravilhosa
 arvore
@@ -733,6 +728,7 @@ abordara
 transformacoes
 construcao
 primeiro
+outros
 contai
 juanito
 juanitonao
@@ -2730,6 +2726,7 @@ paixao
 pensam
 pensamentos
 pereira
+possiveis
 presos
 saindo
 seguidores
@@ -7076,6 +7073,7 @@ perdem
 poeira
 portuguesas
 posicionamento
+pracas
 preferido
 primos
 procurado
@@ -11988,6 +11986,7 @@ gostosas
 gramas
 handebol
 hostil
+im
 imposta
 inaugurada
 inc
